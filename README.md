@@ -17,7 +17,8 @@ A signed, F-Droid-compatible app repository hosted on GitHub Pages.
 1. Copy the signed APK into `fdroid/repo/` named `<packageName>_<versionCode>.apk`.
 2. Update `metadata/org.opensource.pdfreader.yml` with the new `versionName`, `versionCode` and commit.
 3. Run `python3 scripts/gen_index.py` to rebuild and sign `index-v1.jar` and `index.jar`.
-4. Commit and push to `main`; GitHub Pages serves `fdroid/repo/` directly.
+4. Commit and push to `main`, then publish the same commit to GitHub Pages with
+   `git push origin main:gh-pages` (Pages currently serves the `gh-pages` branch root).
 
 The repo signing key (`fdroid-repo.jks`) is kept private outside this repository; set
 `FDROID_REPO_KEYSTORE`, `FDROID_REPO_ALIAS`, and `FDROID_REPO_PASS` if regenerating the index
