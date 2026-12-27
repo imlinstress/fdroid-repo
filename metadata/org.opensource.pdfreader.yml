@@ -1,0 +1,35 @@
+Categories:
+  - Reading
+  - Office
+License: MIT
+AuthorName: Open PDF Reader contributors
+WebSite: https://github.com/imlinstress/open-pdf-reader
+SourceCode: https://github.com/imlinstress/open-pdf-reader
+IssueTracker: https://github.com/imlinstress/open-pdf-reader/issues
+Changelog: https://github.com/imlinstress/open-pdf-reader/blob/main/RELEASE_NOTES.md
+Summary: Clean-room, open-source PDF viewer with a full reader menu
+Description: |
+  Open PDF Reader is a clean-room, permissively licensed PDF viewer
+  for Android, written from scratch with no code or assets taken from proprietary
+  PDF readers.
+
+  Features:
+  * Open PDFs from the file picker, ACTION_VIEW or ACTION_SEND
+  * Continuous, single-page and two-page layouts; pan, fling, pinch-to-zoom
+  * Double tap to fit a page's text width to the display
+  * Full "More options" menu: full screen, night mode, theme (System/Light/Dark),
+    go to page, page thumbnails, find in document, contents/outline, bookmarks,
+    read page aloud, print, share PDF, PDF to CSV, open PDF, licenses and about
+  * No network access, no ads, no analytics, no account
+
+  App code is MIT licensed. Third-party libraries (pdfium-android, PDFBox-Android,
+  Bouncy Castle, Android Support util) are permissively licensed and listed in the
+  app's Licenses dialog and in NOTICE in the source repository.
+
+Builds:
+  - versionName: 1.1.1
+    versionCode: 6
+    commit: 96d631289a8bd2fcd64a85c2a7c15dae6f20694f
+    prebuild: ./scripts/fetch-deps.sh
+    build: ./build.sh
+    output: build/open-pdf-reader-signed.apk

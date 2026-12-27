@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><fdroid><repo name="imlinstress F-Droid Repo" icon="icon.png" timestamp="1798394650" url="https://imlinstress.github.io/fdroid-repo/fdroid/repo" version="1"><description>Free and open-source Android apps built by imlinstress.</description></repo><application id="org.opensource.pdfreader"><id>org.opensource.pdfreader</id><name>Open PDF Reader</name><summary>Clean-room, open-source PDF viewer with a full reader menu</summary><desc>Open PDF Reader is a clean-room, permissively licensed PDF viewer
+for Android, written from scratch with no code or assets taken from proprietary
+PDF readers.
+
+Features:
+* Open PDFs from the file picker, ACTION_VIEW or ACTION_SEND
+* Continuous, single-page and two-page layouts; pan, fling, pinch-to-zoom
+* Double tap to fit a page's text width to the display
+* Full "More options" menu: full screen, night mode, theme (System/Light/Dark),
+  go to page, page thumbnails, find in document, contents/outline, bookmarks,
+  read page aloud, print, share PDF, PDF to CSV, open PDF, licenses and about
+* No network access, no ads, no analytics, no account
+
+App code is MIT licensed. Third-party libraries (pdfium-android, PDFBox-Android,
+Bouncy Castle, Android Support util) are permissively licensed and listed in the
+app's Licenses dialog and in NOTICE in the source repository.
+
+Source code and releases: https://github.com/imlinstress/open-pdf-reader</desc><license>MIT</license><categories>Reading,Office</categories><web>https://github.com/imlinstress/open-pdf-reader</web><source>https://github.com/imlinstress/open-pdf-reader</source><tracker>https://github.com/imlinstress/open-pdf-reader/issues</tracker><changelog>https://github.com/imlinstress/open-pdf-reader/blob/main/RELEASE_NOTES.md</changelog><marketversion>1.1.1</marketversion><marketvercode>6</marketvercode><package><version>1.1.1</version><versioncode>6</versioncode><apkname>org.opensource.pdfreader_6.apk</apkname><size>32667104</size><sdkver>26</sdkver><targetSdkVersion>34</targetSdkVersion><sig>a2a69257c0b39722f742a4449e0db22c</sig><signer>8e38eecf26829104f7cc310c46da7d92f4da2ca94bae16b8fac27d9abbf3e2c5</signer><hash type="sha256">10d2fb7212745f22c228da61375df3a12913d82627e6db7afdbbc63c6cb3f925</hash><permissions>READ_EXTERNAL_STORAGE</permissions></package></application></fdroid>
