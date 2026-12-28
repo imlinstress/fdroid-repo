@@ -43,9 +43,9 @@ Features:
   read page aloud, print, share PDF, PDF to CSV, open PDF, licenses and about
 * No network access, no ads, no analytics, no account
 
-App code is MIT licensed. Third-party libraries (pdfium-android, PDFBox-Android,
-Bouncy Castle, Android Support util) are permissively licensed and listed in the
-app's Licenses dialog and in NOTICE in the source repository.
+Page rendering uses Android's system PdfRenderer. App code is MIT licensed.
+Third-party libraries (PDFBox-Android, Bouncy Castle) are permissively licensed
+and listed in the app's Licenses dialog and in NOTICE in the source repository.
 
 Source code and releases: https://github.com/imlinstress/open-pdf-reader"""
 LICENSE = "MIT"
