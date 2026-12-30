@@ -20,7 +20,7 @@ REPO_DIR = os.path.join(ROOT, "fdroid", "repo")
 REPO_URL = "https://imlinstress.github.io/fdroid-repo/fdroid/repo"
 KEYSTORE = os.environ.get(
     "FDROID_REPO_KEYSTORE",
-    "/data/data/com.termux/files/home/pdfreader-clean/keystore/fdroid-repo.jks",
+    "/data/data/com.termux/files/home/.signing-keys/fdroid-repo.jks",
 )
 KS_ALIAS = os.environ.get("FDROID_REPO_ALIAS", "fdroidrepo")
 KS_PASS = os.environ.get("FDROID_REPO_PASS", "fdroidrepo123")
@@ -29,31 +29,29 @@ AAPT = os.environ.get("AAPT", "/data/data/com.termux/files/usr/bin/aapt")
 
 APP_NAME = "Open PDF Reader"
 APP_ID = "org.opensource.pdfreader"
-SUMMARY = "Clean-room, open-source PDF viewer with a full reader menu"
-DESCRIPTION = """Open PDF Reader is a clean-room, permissively licensed PDF viewer
-for Android, written from scratch with no code or assets taken from proprietary
-PDF readers.
+SUMMARY = "Open-source MuPDF PDF viewer with double-tap fit and PDF-to-CSV export"
+DESCRIPTION = """Open PDF Reader is a free and open-source PDF viewer for Android
+based on the MuPDF rendering engine.
 
 Features:
 * Open PDFs from the file picker, ACTION_VIEW or ACTION_SEND
-* Continuous, single-page and two-page layouts; pan, fling, pinch-to-zoom
-* Double tap to fit a page's text width to the display
-* Full "More options" menu: full screen, night mode, theme (System/Light/Dark),
-  go to page, page thumbnails, find in document, contents/outline, bookmarks,
-  read page aloud, print, share PDF, PDF to CSV, open PDF, licenses and about
+* Pan, fling, and pinch-to-zoom
+* Double tap to fit the page's text ink width to the display; double tap again
+  to restore the original zoom and scroll position
+* Fullscreen reading mode and night/theme options
+* PDF text to CSV export
 * No network access, no ads, no analytics, no account
 
-Page rendering uses Android's system PdfRenderer. App code is MIT licensed.
-Third-party libraries (PDFBox-Android, Bouncy Castle) are permissively licensed
-and listed in the app's Licenses dialog and in NOTICE in the source repository.
+Licensed under GPL-3.0-or-later. Includes MuPDF (Copyright Artifex Software,
+Inc.), licensed under AGPL-3.0 or an Artifex commercial license.
 
-Source code and releases: https://github.com/imlinstress/open-pdf-reader"""
-LICENSE = "MIT"
+Source code, releases and rebuild kit: https://github.com/imlinstress/open-pdf-reader"""
+LICENSE = "GPL-3.0-or-later"
 CATEGORIES = ["Reading", "Office"]
 WEBSITE = "https://github.com/imlinstress/open-pdf-reader"
 SOURCE_CODE = "https://github.com/imlinstress/open-pdf-reader"
 ISSUE_TRACKER = "https://github.com/imlinstress/open-pdf-reader/issues"
-CHANGELOG = "https://github.com/imlinstress/open-pdf-reader/blob/main/RELEASE_NOTES.md"
+CHANGELOG = "https://github.com/imlinstress/open-pdf-reader/releases"
 
 
 def sha256_file(path):

@@ -3,14 +3,19 @@
 A signed, F-Droid-compatible app repository hosted on GitHub Pages.
 
 - Repository URL: `https://imlinstress.github.io/fdroid-repo/fdroid/repo`
-- Repository signing fingerprint (SHA-256): `111e905d7e021f202296c018142ed0811fc333902239283e44cd29631453e0c8`
-- Add-repo link: https://imlinstress.github.io/fdroid-repo/fdroid/repo?fingerprint=111e905d7e021f202296c018142ed0811fc333902239283e44cd29631453e0c8
+- Repository signing fingerprint (SHA-256): `610c4b65a8dd74c42a1d3b64f2ade36a956587952a7465684de37f44b59490ea`
+- Add-repo link: https://imlinstress.github.io/fdroid-repo/fdroid/repo?fingerprint=610c4b65a8dd74c42a1d3b64f2ade36a956587952a7465684de37f44b59490ea
+
+**Note:** the previous repository index key (`111e905d…`) was lost, so the
+index signing fingerprint changed. Existing subscribers must remove and re-add
+the repository using the new link above. App APK signatures are unchanged, so
+installed Open PDF Reader versions still upgrade in place.
 
 ## Apps
 
 | App | Package | Latest |
 | --- | --- | --- |
-| Open PDF Reader | `org.opensource.pdfreader` | 1.1.1 (versionCode 6) |
+| Open PDF Reader | `org.opensource.pdfreader` | 1.3.1 (versionCode 17) |
 
 ## Updating the repo
 
