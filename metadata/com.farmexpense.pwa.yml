@@ -1,0 +1,12 @@
+Name: Farm Expense
+Categories:
+  - Finance
+License: GPL-3.0-or-later
+Summary: Track farm expenses and income offline
+Description: |
+  Farm Expense is an offline Android app for recording and reviewing farm
+  expenses and income.
+
+  * Record expenses by category and date
+  * Browse and summarize entries offline
+  * No ads, no analytics, no account

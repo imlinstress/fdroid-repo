@@ -1,0 +1,11 @@
+Name: CSV Editor
+Categories:
+  - Office
+License: GPL-3.0-or-later
+Summary: Edit and manage CSV files on Android
+Description: |
+  CSV Editor is an offline Android app for viewing, editing and saving CSV
+  spreadsheets directly on the device.
+
+  * Open and edit CSV files without an internet connection
+  * No ads, no analytics, no account

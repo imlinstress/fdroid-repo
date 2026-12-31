@@ -1,0 +1,12 @@
+Name: QR Logo Maker
+Categories:
+  - Graphics
+License: GPL-3.0-or-later
+Summary: Create styled QR codes with a custom logo
+Description: |
+  QR Logo Maker creates QR codes with optional custom logos and colors,
+  entirely on the device.
+
+  * Offline QR code generation
+  * Custom logo and color options
+  * No ads, no analytics, no account

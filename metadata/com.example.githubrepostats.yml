@@ -1,0 +1,13 @@
+Name: GitHub Repo Stats
+Categories:
+  - Development
+License: GPL-3.0-or-later
+WebSite: https://github.com/imlinstress/GitHubRepoStats
+SourceCode: https://github.com/imlinstress/GitHubRepoStats
+IssueTracker: https://github.com/imlinstress/GitHubRepoStats/issues
+Summary: View GitHub repository statistics
+Description: |
+  GitHub Repo Stats is a small Android app for viewing GitHub repository
+  statistics.
+
+  Source code: https://github.com/imlinstress/GitHubRepoStats

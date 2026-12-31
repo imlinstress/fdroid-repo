@@ -1,0 +1,12 @@
+Name: Olive Lab Analyzer
+Categories:
+  - Science
+  - Agriculture
+License: GPL-3.0-or-later
+Summary: Analyze olive lab measurements offline
+Description: |
+  Olive Lab Analyzer is an offline Android tool for analyzing olive laboratory
+  measurements. Provided in separate arm64-v8a and armeabi-v7a builds.
+
+  * Works fully offline
+  * No ads, no analytics, no account

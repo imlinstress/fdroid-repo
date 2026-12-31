@@ -8,14 +8,24 @@ A signed, F-Droid-compatible app repository hosted on GitHub Pages.
 
 **Note:** the previous repository index key (`111e905d…`) was lost, so the
 index signing fingerprint changed. Existing subscribers must remove and re-add
-the repository using the new link above. App APK signatures are unchanged, so
-installed Open PDF Reader versions still upgrade in place.
+the repository using the new link above. App APK signatures are unchanged for
+existing versions, but Open PDF Reader v1.3.2 uses a new signing key (the
+original `8e38eecf…` key was lost), so v1.3.1 users must uninstall before
+installing v1.3.2.
 
 ## Apps
 
 | App | Package | Latest |
 | --- | --- | --- |
-| Open PDF Reader | `org.opensource.pdfreader` | 1.3.1 (versionCode 17) |
+| Open PDF Reader | `org.opensource.pdfreader` | 1.3.2 (versionCode 18) |
+| QR Logo Maker | `com.example.qrlogo` | 1.2 (versionCode 3) |
+| Watermarker | `com.example.watermarker.pro` | 4.2 (versionCode 6) |
+| GitHub Repo Stats | `com.example.githubrepostats` | 1 (versionCode 1) |
+| Insulin Tracker | `com.example.insulintracker` | 5.5 (versionCode 46) |
+| Farm Expense | `com.farmexpense.pwa` | 4.2.2 (versionCode 11) |
+| Olive Lab Analyzer | `com.labanalyzer` | 1.2.0 (versionCode 3) |
+| PDF Reader (CSV tools) | `com.pdfreader.app` | 0.1.2 (versionCode 3) |
+| CSV Editor | `tech.brianrayburn.csv_editor` | 1.0.13 (versionCode 26) |
 
 ## Updating the repo
 

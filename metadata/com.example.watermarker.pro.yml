@@ -1,0 +1,10 @@
+Name: Watermarker
+Categories:
+  - Graphics
+License: GPL-3.0-or-later
+Summary: Add watermarks to photos offline
+Description: |
+  Watermarker adds text or image watermarks to photos locally on the device.
+
+  * Offline image watermark tool
+  * No ads, no analytics, no account

@@ -1,3 +1,4 @@
+Name: Open PDF Reader
 Categories:
   - Reading
   - Office
@@ -7,7 +8,7 @@ WebSite: https://github.com/imlinstress/open-pdf-reader
 SourceCode: https://github.com/imlinstress/open-pdf-reader
 IssueTracker: https://github.com/imlinstress/open-pdf-reader/issues
 Changelog: https://github.com/imlinstress/open-pdf-reader/releases
-Summary: Open-source MuPDF PDF viewer with double-tap fit and PDF-to-CSV export
+Summary: Open-source MuPDF PDF viewer with search, highlights, comments and CSV export
 Description: |
   Open PDF Reader is a free and open-source PDF viewer for Android
   based on the MuPDF rendering engine.
@@ -17,6 +18,8 @@ Description: |
   * Pan, fling, and pinch-to-zoom
   * Double tap to fit the page's text ink width to the display; double tap again
     to restore the original zoom and scroll position
+  * Text search ("Find in document"), highlight search matches, and add
+    sticky-note comments to pages (saved into the PDF)
   * Fullscreen reading mode and night/theme options
   * PDF text to CSV export
   * No network access, no ads, no analytics, no account
@@ -27,6 +30,12 @@ Description: |
   Source code, releases and rebuild kit: https://github.com/imlinstress/open-pdf-reader
 
 Builds:
+  - versionName: 1.3.2
+    versionCode: 18
+    commit: bc0cab1
+    # Rebuilt from the apktool-decoded tree in the v1.3.2 release asset
+    # open-pdf-reader-v1.3.2.apk (minimal PdfAnnotate helper + two menu items)
+    output: open-pdf-reader-v1.3.2.apk
   - versionName: 1.3.1
     versionCode: 17
     commit: bc0cab1

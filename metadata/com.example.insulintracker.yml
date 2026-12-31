@@ -1,0 +1,17 @@
+Name: Insulin Tracker
+Categories:
+  - Health
+License: GPL-3.0-or-later
+WebSite: https://github.com/imlinstress/InsulinTracker
+SourceCode: https://github.com/imlinstress/InsulinTracker
+IssueTracker: https://github.com/imlinstress/InsulinTracker/issues
+Summary: Track insulin doses and blood glucose offline
+Description: |
+  Insulin Tracker is an offline Android app for logging insulin doses and
+  blood glucose readings, with a home-screen widget.
+
+  * Local-only storage; no account or network access
+  * Home-screen widget
+  * No ads, no analytics
+
+  Source code: https://github.com/imlinstress/InsulinTracker

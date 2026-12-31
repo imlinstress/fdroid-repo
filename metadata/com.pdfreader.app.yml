@@ -1,0 +1,13 @@
+Name: PDF Reader (CSV tools)
+Categories:
+  - Reading
+  - Office
+License: GPL-3.0-or-later
+Summary: PDF viewer with CSV export tools
+Description: |
+  PDF Reader with integrated PDF text to CSV export, built from the
+  pdf-csv-tools project.
+
+  * View PDF documents offline
+  * Export PDF text to CSV
+  * No ads, no analytics, no account
